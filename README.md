@@ -15,9 +15,7 @@
 <div align="center">
   
 # 💫About Me :
-🔭 I’m currently working as a Freelancer!
-  
-🌱 I’m currently learning : AI Development
+🔭 I’m currently working on Full-Stack and AI development as a Freelancer!
 
   👯 I’m open to collaborate with anyone
 
