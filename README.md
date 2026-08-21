@@ -1,3 +1,5 @@
+
+
 <h3 align="center">
 
 ![](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header)
@@ -21,7 +23,7 @@
 
   🤔 I’m Not looking for help
 
-  💬 Ask me about for any help
+  💬 Ask me for any help
 
 
   <!-- through website https://codewhiteweb.thedev.id/contact -->
